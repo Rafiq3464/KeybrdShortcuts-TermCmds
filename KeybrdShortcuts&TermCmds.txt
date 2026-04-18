@@ -1,0 +1,56 @@
+Action 	Windows (Command Prompt)
+Print current directory path		cd (with no arguments)
+List folder contents		dir
+Change directory		cd [folder_name]
+Create a new folder		mkdir [folder_name]
+Create a blank file		type nul > [file_name]
+Delete a file		del [file_name]
+Move or Rename		move [source] [destination]
+Copy a file		copy [source] [destination]
+
+
+
+
+
+
+Essential General Windows Shortcuts
+Ctrl+C (or Ctrl+Insert): Copy selected item.
+Ctrl+X: Cut selected item.
+Ctrl+V (or Shift+Insert): Paste selected item.
+Ctrl+Z: Undo an action.
+Ctrl+A: Select all items.
+Alt+Tab: Switch between open apps.
+Alt+F4: Close active item or exit app.
+Win+L: Lock your PC.
+Win+D: Display/hide desktop.
+Ctrl+Shift+Esc: Open Task Manager. 
+Wikipedia
+Wikipedia
+ +4
+Windows Key Shortcuts
+Win: Open/close Start Menu.
+Win+E: Open File Explorer.
+Win+I: Open Settings.
+Win+R: Open Run dialog box.
+Win+S: Open Search.
+Win+Up/Down Arrow: Maximize/Minimize windows. 
+State of Nevada (.gov)
+State of Nevada (.gov)
+Browser Shortcuts (Chrome, Edge, Firefox) 
+Ctrl+T: Open a new tab.
+Ctrl+Shift+T: Reopen the last closed tab.
+Ctrl+W: Close the current tab.
+Ctrl+F: Find in page.
+Ctrl+L: Highlight URL bar.
+Ctrl+H: Open history.
+Ctrl+J: Open downloads. 
+Google Help
+Google Help
+ +2
+Document & Editing Shortcuts
+Ctrl+S: Save file.
+Ctrl+P: Print document.
+Ctrl+F: Find.
+Ctrl+B: Bold highlighted text.
+Ctrl+I: Italicize text.
+Ctrl+U: Underline text. 
